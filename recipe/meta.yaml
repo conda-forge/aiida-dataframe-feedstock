@@ -1,5 +1,5 @@
 {% set name = "aiida-dataframe" %}
-{% set version = "0.2.0" %}
+{% set version = "0.3.0" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 99b88c23f778c5f568e6cda5bb4ea95f971da7f7f39b80809952eaa6a4143fd6
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 63220751b14e9a3bab3a69b0a4a88890f9c2f5f7f563b6c7123e34d5dda7f79b
 
 build:
   number: 0
